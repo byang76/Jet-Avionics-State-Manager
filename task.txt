@@ -1,0 +1,10 @@
+For task 6, you will be creating a flight mode state manager with guard conditions.
+ The goal is to develop a C++ application that manages aircraft operating modes for a jet.
+  This will focus on reasoning and reliability. 
+  When doing control transitions between aircraft operating modes, 
+  it should validate requested change, reject, unsafe, or invalid, transitions, and maintain a history of motion changes. 
+  You are expected to complete this task within 4 hours. 
+   Your program must support all the following operating, modes off, startup, Taxi, takeoff, climb, cruise, descent, landing, and emergency. 
+   The output of your program should provide the current mode and result after each request. 
+   You should also have a total print out of the entire session. 
+This is due at 1230 today.

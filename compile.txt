@@ -1,0 +1,5 @@
+g++ -std=c++17 main.cpp Climb.cpp Cruise.cpp Descent.cpp Land.cpp Park.cpp TakeOff.cpp Taxi.cpp Transition.cpp FlightModeStateManager.cpp -o flight
+./flight
+
+g++ -std=c++17 unit_test.cpp Climb.cpp Cruise.cpp Descent.cpp Land.cpp Park.cpp TakeOff.cpp Taxi.cpp Transition.cpp FlightModeStateManager.cpp -o test
+./test
